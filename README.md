@@ -50,8 +50,23 @@ Key logic:
 
 ---
 
-## 📷 Demo
-*(Insert photo or video link of your setup here once available)*
+## 📸 Images
+
+### 🔌 Circuit Diagram
+![Electrical schematic of the LED strip controller](docs/images/LedStripControllerDiagram.png)  
+> Electrical schematic generated in TinkerCAD showing the wiring of the LED strip controller.
+
+---
+
+### 🖥️ TinkerCAD Circuit View
+![TinkerCAD breadboard view of the LED strip controller](docs/images/LedStripControllerCircuit.png)  
+> Visual representation of the circuit in TinkerCAD, as seen when building the setup.
+
+---
+
+### 📷 Real Circuit Photo
+![Real-world LED strip controller circuit powered on](docs/images/LedStripControllerRealCircuit.jpg)  
+> Photograph of the actual physical circuit with the LED strip powered on and illuminated.
 
 ---
 
